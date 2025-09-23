@@ -1,0 +1,8 @@
+Esta es una notaaa
+git config --global user.name "XXXXX"
+git config --global user.email "XXXX@XXXX"
+
+git init
+git add
+git status
+git add . 
