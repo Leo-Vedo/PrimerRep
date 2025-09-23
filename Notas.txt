@@ -1,6 +1,6 @@
 Esta es una notaaa
 git config --global user.name "XXXXX"
-git config --global user.email "XXXX@XXXX"
+git config --global user.email "XXXX@XXXX" :D
 
 git init
 git add
